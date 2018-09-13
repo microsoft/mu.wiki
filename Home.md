@@ -4,6 +4,11 @@ Project Mu is a modular adaptation of TianoCore's [edk2](https://github.com/tian
 
 ## Getting Started
 
+### Project Organization
+
+https://github.com/Microsoft/mu_basecore
+https://github.com/Microsoft/mu_plus
+https://github.com/Microsoft/mu_tiano_plus
 
 ## Build & Test
 
