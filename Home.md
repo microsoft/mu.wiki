@@ -10,9 +10,16 @@ This wiki is hosted on the main repository for Project Mu, which is used as a ce
 
 For now, an overview of the repositories and what code you'll find there...
 
-* https://github.com/Microsoft/mu_basecore
-* https://github.com/Microsoft/mu_plus
-* https://github.com/Microsoft/mu_tiano_plus
+#### [Mu Basecore](https://github.com/Microsoft/mu_basecore)
+
+This repository is considered foundational and fundamental to Project Mu. The guiding philosophy is that this code should be:
+
+* Common to any architecture -or-
+*
+
+#### [Mu Common Plus](https://github.com/Microsoft/mu_plus)
+
+#### [Mu Tiano Plus](https://github.com/Microsoft/mu_tiano_plus)
 
 ## Build & Test
 
