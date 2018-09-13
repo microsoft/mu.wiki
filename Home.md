@@ -10,16 +10,22 @@ This wiki is hosted on the main repository for Project Mu, which is used as a ce
 
 For now, an overview of the repositories and what code you'll find there...
 
-#### [Mu Basecore](https://github.com/Microsoft/mu_basecore)
+#### Mu Basecore [[Link]](https://github.com/Microsoft/mu_basecore)
 
-This repository is considered foundational and fundamental to Project Mu. The guiding philosophy is that this code should be:
+This repository is considered foundational and fundamental to Project Mu. The guiding philosophy is that this code should be one or more of the following:
 
-* Common to any architecture -or-
-*
+* Part of the build system
+* Common to any silicon architecture
+* Part of the "API layer" that contains protocol and library definitions including
+  * Industry Standards
+  * UEFI Specifications
+  * ACPI Specifications
+* Part of the "PI" layer that contains driver dispatch logic, event/signaling logic, or memory management logic
+  * This can also include central technologies like variable services
 
-#### [Mu Common Plus](https://github.com/Microsoft/mu_plus)
+#### Mu Common Plus [[Link]](https://github.com/Microsoft/mu_plus)
 
-#### [Mu Tiano Plus](https://github.com/Microsoft/mu_tiano_plus)
+#### Mu Tiano Plus [[Link]](https://github.com/Microsoft/mu_tiano_plus)
 
 ## Build & Test
 
