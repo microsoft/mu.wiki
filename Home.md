@@ -33,6 +33,21 @@ This repository contains only modules that were originally sourced from TianoCor
 
 ## Build & Test
 
+### Build
+
+The central build component for Project Mu is found in Mu Basecore. It is in the UefiBuild Python module in the UefiBuild directory. The easiest way to invoke the builder for testing is the leverage the CoreBuild script located in the same directory (NOTE: This functionality is being restored to work with the new structure of Project Mu. Stay tuned for updates.)
+
+More info to come. We hope to soon release a reference project that will provide a more concrete example of how to integrate the Project Mu build system with any UEFI project.
+
+### Test
+
+Project Mu testing infrastructure has a few main components:
+
+* The MsUnitTestPkg in Mu Basecore contains all of the libraries and business logic to build a unit test app leveraging the Mu unit test framework.
+* The UefiTestingPkg in Mu Common Plus contains several types of tests for existing technologies. We strive to add more all the time.
+* The XmlSupportPkg in Mu Common Plus contains helper libraries for formatting test results to be viewed on host systems.
+
+More info to come.
 
 ## Having trouble?
 
