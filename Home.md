@@ -25,7 +25,11 @@ This repository is considered foundational and fundamental to Project Mu. The gu
 
 #### Mu Common Plus [[Link]](https://github.com/Microsoft/mu_plus)
 
+The packages found in this repository are contributed entirely by Project Mu. They should be common to all silicon architectures and only depend on Mu Basecore. These packages provide features and functionality that are entirely optional, but may be recommended for PC platform FW.
+
 #### Mu Tiano Plus [[Link]](https://github.com/Microsoft/mu_tiano_plus)
+
+This repository contains only modules that were originally sourced from TianoCore. They are not essential for any particular platform, but are likely useful to many platforms. The versions contained in this repo are modified and/or improved to work with the rest of Project Mu.
 
 ## Build & Test
 
