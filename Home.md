@@ -51,14 +51,18 @@ More info to come.
 
 ## Having trouble?
 
+Skim the [FAQ](https://github.com/Microsoft/mu/wiki/FAQ)
+
+Contact info to come.
 
 ## Release Process
 
 
 ## Reporting Issues
 
-For non-security issues use GitHub Issues
+For non-security issues, use GitHub Issues
 
+Contact info to come.
 
 ## Contributing
 
