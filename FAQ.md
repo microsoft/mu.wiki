@@ -2,7 +2,7 @@
  
 #### How is this related to TianoCore?
  
-As you can probably tell, Project Mu is based entirely on TianoCore. It represents a variant of TianoCore that was customized within Microsoft for the Surface. It will also be found inside more and more Microsoft products outside of Surface. It's not exactly a staging branch for TianoCore, as there are some changes that may not have application within or meet the explicit goals of that project, but it is a place where features and changes can be publicly featured and discussed.
+As you can probably tell, Project Mu is based on [TianoCore](https://www.tianocore.org). It represents a variant of TianoCore that was customized within Microsoft for scaling and maintainability. It's not exactly a staging branch for TianoCore, as there are some changes that may not have application within or meet the explicit goals of that project, but it is a place where features and changes can be publicly featured and discussed.
  
 #### So, is this a fork?
  
